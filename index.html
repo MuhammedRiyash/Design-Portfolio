@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F4F1EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0F0F0F" media="(prefers-color-scheme: dark)">
+  <title>Jai Kumar — Graphic Designer</title>
+  <meta name="description" content="Jai Kumar is a graphic designer based in India. Brand identity, editorial design, posters, and art direction for people who care about the details.">
+  <meta property="og:title" content="Jai Kumar — Graphic Designer">
+  <meta property="og:description" content="Brand identity, editorial design, posters, and art direction.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="apple-touch-icon" href="favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Custom cursor (desktop only; hidden on touch via CSS) -->
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <!-- =========================================
+       1. NAV
+       ========================================= -->
+  <header class="nav" role="banner">
+    <div class="nav__inner">
+      <a class="nav__wordmark" href="#top" aria-label="Jai Kumar — home">
+        <span>Jai Kumar</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav__actions">
+        <button class="theme-toggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">☀</span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">☾</span>
+        </button>
+        <a class="btn btn--pill" href="#contact">Let's talk <span aria-hidden="true">→</span></a>
+        <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobile-menu" hidden aria-hidden="true">
+    <div class="mobile-menu__inner">
+      <nav aria-label="Mobile primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="mobile-menu__email"><a href="mailto:hello@jaikumar.design">hello@jaikumar.design</a></p>
+    </div>
+  </div>
+
+  <main id="main">
+    <span id="top" tabindex="-1" aria-hidden="true"></span>
+
+    <!-- =========================================
+         2. HERO
+         ========================================= -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero__top">
+        <div class="hero__lead">
+          <p class="eyebrow eyebrow--mono">GRAPHIC DESIGNER · BASED IN INDIA · AVAILABLE FOR WORK</p>
+
+          <h1 class="hero__heading" id="hero-heading">
+            <span class="hero__line">Crafting brands</span>
+            <span class="hero__line">that <em>feel</em> right.</span>
+          </h1>
+
+          <p class="hero__sub">
+            I'm Jai Kumar. I design identities, posters, and editorial work for people who care about the details.
+          </p>
+        </div>
+
+        <aside class="hero__aside" aria-label="At a glance">
+          <div class="hero__aside-block">
+            <p class="eyebrow--mono">(Studio)</p>
+            <p class="hero__aside-text">An independent practice based in Bengaluru. Small teams, solo founders, one project at a time.</p>
+          </div>
+          <div class="hero__aside-block">
+            <p class="eyebrow--mono">(Currently)</p>
+            <p class="hero__aside-text">Open to identity &amp; editorial work from <strong>June 2025</strong>. Two slots left this quarter.</p>
+          </div>
+          <a class="hero__aside-cta" href="#work">
+            <span class="eyebrow--mono">View latest work</span>
+            <span class="hero__aside-arrow" aria-hidden="true">→</span>
+          </a>
+        </aside>
+      </div>
+
+      <figure class="hero__media">
+        <img
+          src="assets/hero-01.png"
+          alt="Featured work — a layered editorial composition introducing the portfolio"
+          width="2400" height="1600"
+          loading="eager"
+          decoding="async">
+        <figcaption class="hero__scroll" aria-hidden="true">
+          <span>Scroll</span>
+          <span class="hero__scroll-arrow">↓</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <!-- =========================================
+         3. MARQUEE
+         ========================================= -->
+    <section class="marquee" aria-label="Disciplines">
+      <div class="marquee__row" data-marquee-direction="left">
+        <div class="marquee__track">
+          <span>Brand Identity</span><span aria-hidden="true">✦</span>
+          <span>Poster Design</span><span aria-hidden="true">✦</span>
+          <span>Editorial</span><span aria-hidden="true">✦</span>
+          <span>Packaging</span><span aria-hidden="true">✦</span>
+          <span>Typography</span><span aria-hidden="true">✦</span>
+          <span>Art Direction</span><span aria-hidden="true">✦</span>
+          <!-- duplicated for seamless loop -->
+          <span aria-hidden="true">Brand Identity</span><span aria-hidden="true">✦</span>
+          <span aria-hidden="true">Poster Design</span><span aria-hidden="true">✦</span>
+          <span aria-hidden="true">Editorial</span><span aria-hidden="true">✦</span>
+          <span aria-hidden="true">Packaging</span><span aria-hidden="true">✦</span>
+          <span aria-hidden="true">Typography</span><span aria-hidden="true">✦</span>
+          <span aria-hidden="true">Art Direction</span><span aria-hidden="true">✦</span>
+        </div>
+      </div>
+      <div class="marquee__row marquee__row--reverse" data-marquee-direction="right" aria-hidden="true">
+        <div class="marquee__track">
+          <span>Logo Systems</span><span>✦</span>
+          <span>Lookbooks</span><span>✦</span>
+          <span>Naming</span><span>✦</span>
+          <span>Campaigns</span><span>✦</span>
+          <span>Wordmarks</span><span>✦</span>
+          <span>Print</span><span>✦</span>
+          <span>Logo Systems</span><span>✦</span>
+          <span>Lookbooks</span><span>✦</span>
+          <span>Naming</span><span>✦</span>
+          <span>Campaigns</span><span>✦</span>
+          <span>Wordmarks</span><span>✦</span>
+          <span>Print</span><span>✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         4. SELECTED WORK
+         ========================================= -->
+    <section class="work" id="work" aria-labelledby="work-heading">
+      <header class="section-head">
+        <h2 class="section-head__title" id="work-heading">Selected Work</h2>
+        <p class="section-head__label eyebrow--mono">(2022 — 2025)</p>
+      </header>
+
+      <div class="work__grid">
+
+        <a class="work-card work-card--tall" href="work/natureware.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-natureware-cover.png" alt="Natureware wooden cutlery boxes — kraft packaging with green leaf monogram"
+                 loading="lazy" decoding="async" width="1200" height="1500">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Natureware <span class="work-card__rule" aria-hidden="true">—</span> Sustainable Cutlery Identity</h3>
+            <p class="eyebrow--mono">Natureware · 2025 · Brand Identity</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--short" href="work/gaming-team.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-gaming-team-cover.png" alt="Gaming Team esports logo — chrome skull and shield with cyan accents on a brand guideline sheet"
+                 loading="lazy" decoding="async" width="1200" height="900">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Gaming Team <span class="work-card__rule" aria-hidden="true">—</span> Esports Logo System</h3>
+            <p class="eyebrow--mono">Confidential · 2024 · Brand Identity</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--short" href="work/bonka.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-bonka-cover.jpg" alt="Bonka peanut crunch energy bar advertisement — chocolate brown background with a temperature-gauge composition"
+                 loading="lazy" decoding="async" width="1200" height="1500">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Bonka <span class="work-card__rule" aria-hidden="true">—</span> Energy Bar Campaign</h3>
+            <p class="eyebrow--mono">Bonka Foods · 2024 · Packaging &amp; Ad</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--tall" href="work/cafe-menu.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-cafe-menu-cover.jpg" alt="New Drinks &amp; Cakes menu poster — layered cream tickets showing coffee cake, two coffee cake, and tea cake"
+                 loading="lazy" decoding="async" width="1200" height="1700">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">New Drinks &amp; Cakes <span class="work-card__rule" aria-hidden="true">—</span> Cafe Menu Series</h3>
+            <p class="eyebrow--mono">Saigon Cafe · 2023 · Print &amp; Editorial</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--tall" href="work/food-flyer.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-food-flyer-cover.jpg" alt="Delicious food menu flyer — green poster with grunge type and a wrap on a black plate"
+                 loading="lazy" decoding="async" width="1200" height="1700">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Delicious <span class="work-card__rule" aria-hidden="true">—</span> Food Menu Flyer</h3>
+            <p class="eyebrow--mono">Local Kitchen · 2023 · Print Campaign</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--short" href="work/poster-series.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-poster-feel-nature.jpg" alt="Feel the Nature lifestyle poster — a man with arms outstretched against a mountain backdrop, layered with splash-brush compositing and hand-lettered tagline"
+                 loading="lazy" decoding="async" width="1200" height="900">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Poster Series <span class="work-card__rule" aria-hidden="true">—</span> Lifestyle &amp; Event Campaigns</h3>
+            <p class="eyebrow--mono">Self-initiated · 2022 · Poster Series</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-card work-card--short" href="work/sketchbook.html" data-reveal>
+          <figure class="work-card__media">
+            <img src="assets/work-illustration-cover.png" alt="Sketchbook — six circular vector portrait avatars with varied skin tones and hair styles"
+                 loading="lazy" decoding="async" width="1200" height="900">
+          </figure>
+          <div class="work-card__meta">
+            <h3 class="work-card__title">Sketchbook <span class="work-card__rule" aria-hidden="true">—</span> Illustration &amp; Character Design</h3>
+            <p class="eyebrow--mono">Self-initiated · 2022–25 · Illustration</p>
+          </div>
+          <span class="work-card__arrow" aria-hidden="true">↗</span>
+        </a>
+
+        <a class="work-cta" href="#contact" data-reveal>
+          <p class="eyebrow--mono">(Up next)</p>
+          <h3 class="work-cta__title">Got a project?<br>Let's make<br>something <em>good.</em></h3>
+          <span class="work-cta__arrow" aria-hidden="true">→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- =========================================
+         5. ABOUT
+         ========================================= -->
+    <section class="about" id="about" aria-labelledby="about-heading">
+      <div class="about__grid">
+        <figure class="about__portrait" aria-label="Portrait placeholder">
+          <div class="about__portrait-frame">
+            <span class="about__monogram" aria-hidden="true">JK</span>
+            <span class="about__portrait-label eyebrow--mono">Portrait · 2025</span>
+          </div>
+        </figure>
+
+        <div class="about__body">
+          <p class="eyebrow eyebrow--mono">(About)</p>
+          <h2 class="section-head__title" id="about-heading">Design as a quiet conversation.</h2>
+
+          <p>
+            I started designing in college because I couldn't draw fast enough to keep up with my own ideas. Eight years later I still can't, but I've learned to let the work breathe in the gaps. I run a small independent practice from Bengaluru.
+          </p>
+          <p>
+            My favourite projects are the ones where the brief is honest about scope and the client cares about a kerning pair as much as I do. I work with founders, small studios, editors, and the occasional festival. The work is mostly identity, editorial, and print — and the rule is the same across all of it: restraint over flourish, intent over decoration.
+          </p>
+
+          <ul class="stats" aria-label="At a glance">
+            <li><span class="stats__num" data-count-to="50" data-count-suffix="+">0</span><span class="eyebrow--mono">Projects</span></li>
+            <li><span class="stats__num" data-count-to="30" data-count-suffix="+">0</span><span class="eyebrow--mono">Clients</span></li>
+            <li><span class="stats__num" data-count-to="6">0</span><span class="eyebrow--mono">Awards</span></li>
+            <li><span class="stats__num" data-count-to="4">0</span><span class="eyebrow--mono">Yrs Experience</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================
+         6. SERVICES
+         ========================================= -->
+    <section class="services" id="services" aria-labelledby="services-heading">
+      <header class="section-head">
+        <h2 class="section-head__title" id="services-heading">What I do</h2>
+        <p class="section-head__label eyebrow--mono">(Services)</p>
+      </header>
+
+      <div class="services__grid">
+        <article class="service-card" data-reveal>
+          <p class="service-card__num eyebrow--mono">01</p>
+          <h3 class="service-card__title">Brand Identity</h3>
+          <p class="service-card__body">Logo systems, guidelines, and naming support that survive past the launch deck.</p>
+        </article>
+        <article class="service-card" data-reveal>
+          <p class="service-card__num eyebrow--mono">02</p>
+          <h3 class="service-card__title">Editorial Design</h3>
+          <p class="service-card__body">Magazines, books, reports, and lookbooks built on real grids, not vibes.</p>
+        </article>
+        <article class="service-card" data-reveal>
+          <p class="service-card__num eyebrow--mono">03</p>
+          <h3 class="service-card__title">Poster &amp; Print</h3>
+          <p class="service-card__body">Gig posters, campaign work, and exhibition collateral. The kind you actually want on a wall.</p>
+        </article>
+        <article class="service-card" data-reveal>
+          <p class="service-card__num eyebrow--mono">04</p>
+          <h3 class="service-card__title">Art Direction</h3>
+          <p class="service-card__body">Campaign concepts, photography direction, and launch decks for teams that need a north star.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================
+         7. PROCESS
+         ========================================= -->
+    <section class="process" aria-labelledby="process-heading">
+      <header class="section-head">
+        <h2 class="section-head__title" id="process-heading">How we'll work together</h2>
+        <p class="section-head__label eyebrow--mono">(Process)</p>
+      </header>
+
+      <ol class="process__list">
+        <li class="process__step" data-reveal>
+          <p class="process__num eyebrow--mono">01 · Discover</p>
+          <h3 class="process__title">Talk first, brief second.</h3>
+          <p class="process__body">We spend an hour together. I ask too many questions. You leave with a one-page brief that's honest about scope and timeline.</p>
+        </li>
+        <li class="process__step" data-reveal>
+          <p class="process__num eyebrow--mono">02 · Define</p>
+          <h3 class="process__title">Three directions, not seventeen.</h3>
+          <p class="process__body">I write a positioning sketch and pull references. We agree on three routes worth exploring before any pixel moves.</p>
+        </li>
+        <li class="process__step" data-reveal>
+          <p class="process__num eyebrow--mono">03 · Design</p>
+          <h3 class="process__title">Draw, kern, throw away.</h3>
+          <p class="process__body">You see two routes refined to a high finish, not a buffet. We pick the one that's working and push it the rest of the way.</p>
+        </li>
+        <li class="process__step" data-reveal>
+          <p class="process__num eyebrow--mono">04 · Deliver</p>
+          <h3 class="process__title">Files, guidelines, handover.</h3>
+          <p class="process__body">Final assets, brand guidelines, and a 30-minute handover. You leave with everything you need to keep the system honest.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- =========================================
+         8. TESTIMONIALS
+         ========================================= -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <header class="section-head">
+        <h2 class="section-head__title" id="testimonials-heading">Kind words</h2>
+        <p class="section-head__label eyebrow--mono">(Testimonials)</p>
+      </header>
+
+      <div class="testimonials__track" role="list">
+        <figure class="testimonial" role="listitem" data-reveal>
+          <blockquote>
+            <p>Jai redrew our wordmark three times until the "g" stopped bothering him. None of us would have noticed — but it's the version we still use.</p>
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__name">Priya Menon</span>
+            <span class="testimonial__role eyebrow--mono">Founder · Lumen Coffee</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial" role="listitem" data-reveal>
+          <blockquote>
+            <p>I sent him a brief at midnight. He sent back a positioning sketch by noon and the work was better than the brief deserved.</p>
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__name">Arjun Rao</span>
+            <span class="testimonial__role eyebrow--mono">Marketing Lead · Bonka Foods</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial" role="listitem" data-reveal>
+          <blockquote>
+            <p>Working with Jai felt like commissioning a writer. Restraint, clarity, no fluff. The book printed exactly the way the proofs looked.</p>
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__name">Sana Iyer</span>
+            <span class="testimonial__role eyebrow--mono">Editor · Issue 04</span>
+          </figcaption>
+        </figure>
+        <figure class="testimonial" role="listitem" data-reveal>
+          <blockquote>
+            <p>Six months in, the brand still feels like it belongs to us — not a system we're trying to live up to.</p>
+          </blockquote>
+          <figcaption>
+            <span class="testimonial__name">Ravi Krishnan</span>
+            <span class="testimonial__role eyebrow--mono">Founder · Natureware</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- =========================================
+         9. JOURNAL
+         ========================================= -->
+    <section class="journal" id="journal" aria-labelledby="journal-heading">
+      <header class="section-head">
+        <h2 class="section-head__title" id="journal-heading">Journal</h2>
+        <p class="section-head__label eyebrow--mono">(Writing)</p>
+      </header>
+
+      <div class="journal__grid">
+        <article class="journal-card" data-reveal>
+          <p class="journal-card__date eyebrow--mono">May 2025 · 6 min read</p>
+          <h3 class="journal-card__title"><a href="#">Why I stopped using stock fonts.</a></h3>
+          <p class="journal-card__excerpt">On the slow, expensive joy of paying licence fees — and what it does to your taste.</p>
+        </article>
+        <article class="journal-card" data-reveal>
+          <p class="journal-card__date eyebrow--mono">March 2025 · 4 min read</p>
+          <h3 class="journal-card__title"><a href="#">Notes from designing Issue 04.</a></h3>
+          <p class="journal-card__excerpt">What changed when I stopped grid-snapping every photograph in the magazine.</p>
+        </article>
+        <article class="journal-card" data-reveal>
+          <p class="journal-card__date eyebrow--mono">December 2024 · 3 min read</p>
+          <h3 class="journal-card__title"><a href="#">The myth of the perfect grid.</a></h3>
+          <p class="journal-card__excerpt">It doesn't exist, and chasing it will quietly ruin your work.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================
+         10. CONTACT / CTA
+         ========================================= -->
+    <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <div class="contact__lead">
+        <h2 class="contact__heading" id="contact-heading">
+          Got a project?<br>
+          Let's make<br>
+          something <em>good.</em>
+        </h2>
+
+        <p class="contact__email">
+          <a href="mailto:hello@jaikumar.design">hello@jaikumar.design</a>
+        </p>
+
+        <ul class="contact__social" aria-label="Elsewhere">
+          <li><a href="https://instagram.com/" rel="noopener" target="_blank">Instagram <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.behance.net/" rel="noopener" target="_blank">Behance <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/" rel="noopener" target="_blank">LinkedIn <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://read.cv/" rel="noopener" target="_blank">Read.cv <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+
+      <form class="contact__form" novalidate aria-label="Contact form">
+        <div class="field">
+          <label for="f-name">Name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="f-email">Email</label>
+          <input id="f-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="f-type">Project type</label>
+          <select id="f-type" name="type" required>
+            <option value="">Select one…</option>
+            <option>Brand Identity</option>
+            <option>Editorial Design</option>
+            <option>Poster &amp; Print</option>
+            <option>Art Direction</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-msg">Tell me a bit about it</label>
+          <textarea id="f-msg" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">Send <span aria-hidden="true">→</span></button>
+        <p class="form-success" role="status" hidden>Thanks. I'll reply within two working days.</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- =========================================
+       11. FOOTER
+       ========================================= -->
+  <footer class="footer" role="contentinfo">
+    <p class="footer__wordmark" aria-hidden="true">Jai&nbsp;Kumar</p>
+    <div class="footer__row">
+      <p>© 2025 Jai Kumar. All rights reserved.</p>
+      <p>Designed &amp; built with care.</p>
+      <p><span class="eyebrow--mono">IST</span> <time class="footer__clock" datetime="">—:—:—</time></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>

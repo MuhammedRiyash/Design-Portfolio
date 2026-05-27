@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Light theme favicon: warm cream tile, ink-dark italic j,
+       orange accent dot as the tittle, small editorial baseline mark. -->
+  <rect width="64" height="64" rx="14" fill="#F4F1EC"/>
+
+  <!-- italic lowercase 'j' — system serif fallback so it always renders -->
+  <text x="32" y="50"
+        text-anchor="middle"
+        font-family="Georgia, 'Times New Roman', 'Iowan Old Style', serif"
+        font-style="italic"
+        font-weight="700"
+        font-size="58"
+        letter-spacing="-2"
+        fill="#161616">j</text>
+
+  <!-- orange accent dot, sized to mask the glyph's own tittle and read as a deliberate mark -->
+  <circle cx="34" cy="14" r="7" fill="#FF5A1F"/>
+
+  <!-- short baseline tick — small editorial detail visible at 32px and above -->
+  <rect x="11" y="52" width="8" height="2" rx="1" fill="#161616" opacity="0.4"/>
+</svg>
